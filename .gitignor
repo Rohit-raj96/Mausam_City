@@ -1,0 +1,54 @@
+Secrets and environment
+.env
+.env.*
+!.env.example
+
+Python bytecode and caches
+pycache/
+*.py[cod]
+*$py.class
+
+Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+Build/distribution artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+Unit test/coverage
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+htmlcov/
+.tox/
+.pytest_cache/
+
+Jupyter
+.ipynb_checkpoints
+
+OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.code-workspace
+
+Logs and local data
+*.log
+*.sqlite3
+
+Local tool configs
+*.swp
+*.swo

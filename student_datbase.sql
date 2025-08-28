@@ -1,0 +1,25 @@
+show databases;
+CREATE DATABASE IF NOT EXISTS library_db;
+
+USE library_db;
+
+
+CREATE TABLE IF NOT EXISTS student(
+id INT AUTO_INCREMENT PRIMARY KEY,
+fn VARCHAR(100),
+ln VARCHAR(100),
+prg VARCHAR(100),
+email VARCHAR(200),     
+dpt VARCHAR(100),
+cit_nm VARCHAR(100),
+phone VARCHAR(30)
+);
+ALTER TABLE student ADD COLUMN created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP;
+SELECT fn, email, cit_nm, created_at FROM student ORDER BY created_at DESC LIMIT 20;
+ALTER TABLE student
+ADD COLUMN temp_c DECIMAL(5,2) NULL,
+ADD COLUMN temp_f DECIMAL(5,2) NULL,
+ADD COLUMN condition_txt VARCHAR(100) NULL
+ADD COLUMN new_test VARCHAR(1) NULL;
+SELECT * FROM library_db.student ORDER BY id DESC LIMIT 35;
+DESC student;
